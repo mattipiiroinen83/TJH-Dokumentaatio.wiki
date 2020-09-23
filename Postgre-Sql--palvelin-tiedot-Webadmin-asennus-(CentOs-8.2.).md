@@ -24,3 +24,6 @@ Asennetaan Webmin viimeinen versio:
 
 Pääsy webmin sovellukseen seuraavasta osoitteesta root tunnuksilla:
 `https://localhost.localdomain:10000/`
+
+## EDB Postgres asennus 
+[EDP Postgres asennus ohje](https://www.enterprisedb.com/edb-docs/static/docs/epas/12/EDB_Postgres_Advanced_Server_Installation_Guide_Linux_v12.pdf)
