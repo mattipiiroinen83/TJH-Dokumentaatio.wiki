@@ -1,0 +1,19 @@
+## Asennettu CentOS 8.2 64-bit CentOS-8.2.2004-x86_64-dvd1.iso (suomenkielinen)
+
+### Asennetaan Webmin: 
+
+### Avataan nano editor -
+
+`sudo nano /etc/yum.repos.d/webmin.repo`
+
+Lisätään rivit editoriin:
+
+`[Webmin]`
+`name=Webmin Distribution Neutral`
+`#baseurl=https://download.webmin.com/download/yum`
+`mirrorlist=https://download.webmin.com/download/yum/mirrorlist`
+`enabled=1`
+
+Haetaan Web GPG avain:
+
+`sudo rpm --import http://www.webmin.com/jcameron-key.asc`
