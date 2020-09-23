@@ -17,3 +17,10 @@ Lisätään rivit editoriin:
 Haetaan Web GPG avain:
 
 `sudo rpm --import http://www.webmin.com/jcameron-key.asc`
+
+Asennetaan Webmin viimeinen versio:
+
+`sudo dnf install webmin`
+
+Pääsy webmin sovellukseen seuraavasta osoitteesta root tunnuksilla:
+`https://localhost.localdomain:10000/`
